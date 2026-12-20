@@ -1,15 +1,16 @@
-[![make.fun · u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82](https://make.fun/badge/u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82.svg)](https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82?utm_source=github&utm_medium=readme&utm_campaign=u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82)
-[![rank](https://make.fun/badge/u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82/Maden091/calling-sick/rank.svg)](https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82)
-[![reward](https://make.fun/badge/u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82/Maden091/calling-sick/reward.svg)](https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82?utm_source=github&utm_medium=readme&utm_campaign=u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82)
+# One Line: The Funniest Excuse for Calling in Sick (v3)
 
-# Calling in Sick — One-Line Excuse (v2)
+Submission for the make.fun bounty **One Line: The Funniest Excuse for Calling in Sick**.
 
-A single-line, 13-word excuse written to beat a flatter v1 entry by pairing a concrete visual situation with a hyper-specific deadpan twist.
+## Design Notes
+- Single deadpan sentence with no generic illness tropes.
+- Word count kept strictly within 12–14 words with no ambiguous hyphenated tokens.
+- Built to write the exact line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (defaulting to `/output/entry.txt`) and print it to stdout.
 
 ## Run
-
 ```bash
-python3 main.py
+MAKEFUN_OUTPUT_DIR=/tmp/calling-sick-out python3 main.py
 ```
 
-The script prints the excuse to stdout and writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` (creating the directory if missing, and falling back to `/output/entry.txt` if unset or blank).
+## License
+MIT — see [LICENSE](LICENSE).

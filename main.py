@@ -1,16 +1,16 @@
 import os
+from pathlib import Path
 
-
-EXCUSE = "Sorry, my left eyelid won't stop twitching and HR would call it flirting."
+EXCUSE = "I accidentally merged into a funeral procession and feel obligated to bury Gerald."
 
 
 def main() -> None:
+    raw_dir = (os.environ.get("MAKEFUN_OUTPUT_DIR") or "").strip()
+    output_dir = Path(raw_dir or "/output")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    entry_path = output_dir / "entry.txt"
+    entry_path.write_text(f"{EXCUSE}\n", encoding="utf-8")
     print(EXCUSE)
-    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
-    os.makedirs(output_dir, exist_ok=True)
-    output_path = os.path.join(output_dir, "entry.txt")
-    with open(output_path, "w", encoding="utf-8") as handle:
-        handle.write(EXCUSE + "\n")
 
 
 if __name__ == "__main__":
